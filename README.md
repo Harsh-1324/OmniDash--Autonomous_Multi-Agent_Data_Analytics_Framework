@@ -1,9 +1,5 @@
 # OmniDash — Autonomous Multi-Source Decision-Intelligence Engine
 
-**Smart India Hackathon 2026 | Problem Statement ID: SIH26199**  
-**Team Name:** Jet Brains  
-**Category:** Software |  Miscellaneous
-
 OmniDash is an AI-powered, natural-language data analytics assistant designed to help non-technical users retrieve insights from structured databases without manually writing SQL queries. It connects conversational AI with database tools to translate business questions into SQL, retrieve results, and present them in an understandable format.
 
 The project addresses operational data silos, delays in manual reporting, and the challenges of accessing business information across sectors such as hospitality, retail, and financial services.
