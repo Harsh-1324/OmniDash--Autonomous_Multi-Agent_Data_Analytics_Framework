@@ -195,25 +195,6 @@ Additional references listed in the presentation:
 - *A Query Engine for the Agents* — arXiv:2605.27785
 - *CoDA: Agentic Systems for Collaborative Data Visualization* — arXiv:2510.03194
 
-## 👥 Team
-
-**Team Name:** Jet Brains  
-**Team ID:** 133384  
-**Event:** Smart India Hackathon 2026  
-**Problem Statement ID:** SIH26199
-
-**Project Contributors**
-- Harsh
-- Nakul
-- Prajakta
-- Janhvi
-
-
-## 🔗 Project Links
-
-- **Project Resources and Video:** [Google Drive](https://drive.google.com/drive/u/6/folders/1ogtq1PeCkxsfEBUlrNfk2n_roijzbq4C?usp=sharing)
-
----
 
 ## 📄 License
 
